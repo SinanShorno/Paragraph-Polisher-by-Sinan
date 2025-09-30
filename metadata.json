@@ -1,0 +1,5 @@
+{
+  "name": "Paragraph Polisher by Sinan",
+  "description": "An application to analyze a user's handwritten paragraph, understand their writing style, and then generate a new, improved paragraph on a different topic while maintaining the user's unique tone.",
+  "requestFramePermissions": []
+}
